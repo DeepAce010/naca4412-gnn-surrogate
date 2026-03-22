@@ -1,0 +1,9 @@
+torch
+torch-geometric
+h5py
+numpy
+pandas
+matplotlib
+pyvista
+wandb
+scikit-learn

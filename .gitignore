@@ -1,0 +1,19 @@
+# Data files — too large for GitHub
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.pkl
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# WandB logs
+wandb/
+
+# Results outputs
+results/
