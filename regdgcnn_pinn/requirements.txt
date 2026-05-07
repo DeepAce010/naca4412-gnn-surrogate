@@ -1,0 +1,7 @@
+torch
+torch-geometric
+numpy
+h5py
+matplotlib
+wandb
+scipy
